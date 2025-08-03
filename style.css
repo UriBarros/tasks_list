@@ -1,0 +1,83 @@
+/* Estilo geral do corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container principal da aplicação */
+#app {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+#app h1 {
+    margin-top: 0;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Campo de entrada e botão */
+#app input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    box-sizing: border-box; /* Garante que o padding não afete a largura total */
+}
+
+#app button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #5c67f2;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#app button:hover {
+    background-color: #4a54c9;
+}
+
+/* Lista de tarefas */
+#app ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#app li {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between; /* Alinha o texto à esquerda e o link à direita */
+    align-items: center;
+}
+
+/* Remove a borda do último item */
+#app li:last-child {
+    border-bottom: none;
+}
+
+/* Link de exclusão */
+#app a {
+    text-decoration: none;
+    color: #ff4d4d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#app a:hover {
+    text-decoration: underline;
+}
